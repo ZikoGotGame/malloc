@@ -1,0 +1,8 @@
+#include <stdio.h>
+#include <stdint.h>
+
+extern int mm_init (void);
+extern int mm_check (void);
+extern void *mm_malloc (uint32_t size);
+extern void mm_free (void *ptr);
+extern void *mm_realloc(void *ptr, uint32_t size);
